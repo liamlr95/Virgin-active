@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body { background: #F4F2EC; color: #0F0F0E; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, monospace; }
+
+.wire-border { border: 1px solid #0F0F0E; }
+.wire-dashed { border: 1px dashed #0F0F0E; }
+.label-eyebrow { font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; }
+
+/* Hide scrollbars on the overlay scroll container for cleanliness */
+.overlay-scroll::-webkit-scrollbar { width: 8px; }
+.overlay-scroll::-webkit-scrollbar-thumb { background: #0F0F0E; }
